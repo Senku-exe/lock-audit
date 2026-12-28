@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lock-audit"
+version = "0.1.0"
+description = "Offline supply-chain and lockfile security auditor for Python requirements, pyproject.toml, package.json, and lockfile diffs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+authors = [{name = "Subrat Sahu", email = "subratsahu195@gmail.com"}]
+keywords = ["supply-chain", "security", "lockfile", "sbom", "typosquatting", "sarif", "ci", "zero-dependency"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://senku-exe.github.io/#lock-audit"
+Repository = "https://github.com/Senku-exe/lock-audit"
+Issues = "https://github.com/Senku-exe/lock-audit/issues"
+
+[project.scripts]
+lock-audit = "lock_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: Senku-exe/.github/.github/workflows/reusable-python-ci.yml@main
+    with:
+      smoke-command: "lock-audit --version && lock-audit scan . --strict"
